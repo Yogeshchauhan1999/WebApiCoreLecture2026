@@ -29,5 +29,6 @@ namespace WebApiCoreLecture.Models
         public string Designation { get; set;}
 
         public int EmployeeID { get; set; }
+        public DateTime LastModified { get;set; } 
     }
 }
