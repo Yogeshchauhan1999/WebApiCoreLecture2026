@@ -19,5 +19,10 @@ namespace WebApiCoreLecture.Controllers
         {
             return Ok(new Orders());
         }
+
+        public ActionResult DamangedOrderInfo()
+        {
+            return Ok();
+        }
     }
 }
