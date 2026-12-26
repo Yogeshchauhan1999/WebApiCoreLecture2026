@@ -1,0 +1,23 @@
+﻿using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using WebApiCoreLecture.Models;
+
+namespace WebApiCoreLecture.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class Return_OrderController : ControllerBase
+    {
+       [HttpGet]
+       public JsonResult OrderStatus()
+        {
+            return new JsonResult(new { Message = "Order staus is Delivered" });
+        }
+
+        [HttpGet]
+        public ActionResult OrderInfo()
+        {
+            return Ok(new Orders());
+        }
+    }
+}
