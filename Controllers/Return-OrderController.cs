@@ -8,20 +8,22 @@ namespace WebApiCoreLecture.Controllers
     [ApiController]
     public class Return_OrderController : ControllerBase
     {
-       [HttpGet]
+        [HttpGet]
        public JsonResult OrderStatus()
         {
             return new JsonResult(new { Message = "Order staus is Delivered" });
         }
 
-        [HttpGet]
+        [HttpGet("OrderInfo")]
         public ActionResult OrderInfo()
         {
             return Ok(new Orders());
         }
 
+        [HttpGet("DamangedOrderInfo")]
         public ActionResult DamangedOrderInfo()
         {
+            string? status = "Pending";
             return Ok();
         }
     }
