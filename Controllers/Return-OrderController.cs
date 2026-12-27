@@ -21,6 +21,8 @@ namespace WebApiCoreLecture.Controllers
         }
 
         [HttpGet("DamangedOrderInfo")]
+
+        //UnTested Code >>>
         public ActionResult DamangedOrderInfo()
         {
             string? orderStatus = string.Empty;
