@@ -23,7 +23,11 @@ namespace WebApiCoreLecture.Controllers
         [HttpGet("DamangedOrderInfo")]
         public ActionResult DamangedOrderInfo()
         {
+<<<<<<< Updated upstream
             string? status = "Pending";
+=======
+            string? orderStatus = "Pending";
+>>>>>>> Stashed changes
             return Ok();
         }
     }
