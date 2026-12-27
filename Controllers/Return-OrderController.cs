@@ -22,7 +22,8 @@ namespace WebApiCoreLecture.Controllers
 
         public ActionResult DamangedOrderInfo()
         {
-            string? orderStatus = "Pending";
+            string? orderStatus = string.Empty;
+
             return Ok();
         }
     }
