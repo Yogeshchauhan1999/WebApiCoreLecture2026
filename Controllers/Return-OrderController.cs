@@ -23,6 +23,7 @@ namespace WebApiCoreLecture.Controllers
         [HttpGet("DamangedOrderInfo")]
         public ActionResult DamangedOrderInfo()
         {
+            string? orderStatus = string.Empty;
             return Ok();
         }
     }
