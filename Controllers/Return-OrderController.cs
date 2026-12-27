@@ -27,5 +27,10 @@ namespace WebApiCoreLecture.Controllers
             string? orderStatus = string.Empty;
             return Ok();
         }
+
+        public ActionResult OrderTracker()
+        {
+            return new JsonResult(new { Message="Order tacker is perform here"});
+        }
     }
 }
